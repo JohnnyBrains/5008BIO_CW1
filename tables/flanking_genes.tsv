@@ -1,0 +1,89 @@
+id	symbol	biotype	start	end	strand	side	relative_to_target_gene	distance_bp
+ENSG00000125877	ITPA	protein_coding	3208868	3227446	1	overlapping	overlapping	0
+ENSG00000277287		lncRNA	3239696	3245382	1	right (higher coordinate)	upstream	116
+ENSG00000088854	DNAAF9	protein_coding	3249295	3407942	-1	right (higher coordinate)	upstream	9715
+ENSG00000289494		lncRNA	3208025	3209478	-1	left (lower coordinate)	downstream	17939
+ENSG00000303521		lncRNA	3204033	3208361	1	left (lower coordinate)	downstream	19056
+ENSG00000198171	DDRGK1	protein_coding	3188734	3204700	-1	left (lower coordinate)	downstream	22717
+ENSG00000289183		lncRNA	3173685	3190133	1	left (lower coordinate)	downstream	37284
+ENSG00000303766		lncRNA	3182576	3183398	-1	left (lower coordinate)	downstream	44019
+ENSG00000088899	LZTS3	protein_coding	3162617	3174504	-1	left (lower coordinate)	downstream	52913
+ENSG00000185019	UBOX5	protein_coding	3107573	3160196	-1	left (lower coordinate)	downstream	67221
+ENSG00000215251	FASTKD5	protein_coding	3146519	3160196	-1	left (lower coordinate)	downstream	67221
+ENSG00000235958	UBOX5-AS1	lncRNA	3106880	3150867	1	left (lower coordinate)	downstream	76550
+ENSG00000201294	RNU6-1019P	snRNA	3360036	3360142	1	right (higher coordinate)	upstream	120456
+ENSG00000226632	UBE2V1P1	processed_pseudogene	3361880	3362324	-1	right (higher coordinate)	upstream	122300
+ENSG00000263905	RN7SL555P	misc_RNA	3094171	3094509	1	left (lower coordinate)	downstream	132908
+ENSG00000101200	AVP	protein_coding	3082556	3084724	-1	left (lower coordinate)	downstream	142693
+ENSG00000201346	U3	snoRNA	3384229	3384440	1	right (higher coordinate)	upstream	144649
+ENSG00000101405	OXT	protein_coding	3071476	3072517	1	left (lower coordinate)	downstream	154900
+ENSG00000305741		lncRNA	3068634	3072284	-1	left (lower coordinate)	downstream	155133
+ENSG00000288577		lncRNA	3406380	3420848	1	right (higher coordinate)	upstream	166800
+ENSG00000300666		lncRNA	3416927	3441660	-1	right (higher coordinate)	upstream	177347
+ENSG00000125901	MRPS26	protein_coding	3046016	3048254	1	left (lower coordinate)	downstream	179163
+ENSG00000125787	GNRH2	protein_coding	3042814	3045747	1	left (lower coordinate)	downstream	181670
+ENSG00000132670	PTPRA	protein_coding	2870754	3039247	1	left (lower coordinate)	downstream	188170
+ENSG00000225116	TCEAL9P1	processed_pseudogene	3465177	3465444	-1	right (higher coordinate)	upstream	225597
+ENSG00000088812	ATRN	protein_coding	3470965	3651118	1	right (higher coordinate)	upstream	231385
+ENSG00000230568	SF3A3P1	processed_pseudogene	3489529	3491005	-1	right (higher coordinate)	upstream	249949
+ENSG00000215305	VPS16	protein_coding	2840689	2867031	1	left (lower coordinate)	downstream	360386
+ENSG00000132635	PCED1A	protein_coding	2835070	2841190	-1	left (lower coordinate)	downstream	386227
+ENSG00000305241		lncRNA	2820568	2826320	1	left (lower coordinate)	downstream	401097
+ENSG00000198326	TMEM239	protein_coding	2816302	2820284	1	left (lower coordinate)	downstream	407133
+ENSG00000241690		protein_coding	2814968	2818066	1	left (lower coordinate)	downstream	409351
+ENSG00000258713	C20orf141	protein_coding	2814987	2815833	1	left (lower coordinate)	downstream	411584
+ENSG00000125861	GFRA4	protein_coding	3659248	3663483	-1	right (higher coordinate)	upstream	419668
+ENSG00000088882	CPXM1	protein_coding	2794069	2800835	-1	left (lower coordinate)	downstream	426582
+ENSG00000149451	ADAM33	protein_coding	3667962	3682249	-1	right (higher coordinate)	upstream	428382
+ENSG00000226217	RPL19P1	processed_pseudogene	2780614	2781041	1	left (lower coordinate)	downstream	446376
+ENSG00000088827	SIGLEC1	protein_coding	3686970	3712647	-1	right (higher coordinate)	upstream	447390
+ENSG00000088881	EBF4	protein_coding	2692724	2760228	1	left (lower coordinate)	downstream	467189
+ENSG00000297858		lncRNA	3711575	3712959	1	right (higher coordinate)	upstream	471995
+ENSG00000132622	HSPA12B	protein_coding	3730248	3753553	1	right (higher coordinate)	upstream	490668
+ENSG00000101220	ADISSP	protein_coding	3751220	3768738	-1	right (higher coordinate)	upstream	511640
+ENSG00000304600		lncRNA	2703744	2709598	-1	left (lower coordinate)	downstream	517819
+ENSG00000306031		lncRNA	2670177	2693788	-1	left (lower coordinate)	downstream	533629
+ENSG00000101222	SPEF1	protein_coding	3777504	3781448	-1	right (higher coordinate)	upstream	537924
+ENSG00000301261		lncRNA	3777594	3782226	1	right (higher coordinate)	upstream	538014
+ENSG00000125817	CENPB	protein_coding	3783851	3786740	-1	right (higher coordinate)	upstream	544271
+ENSG00000101224	CDC25B	protein_coding	3786772	3806730	1	right (higher coordinate)	upstream	547192
+ENSG00000228293	IDH3B-DT	lncRNA	2664352	2665874	1	left (lower coordinate)	downstream	561543
+ENSG00000101365	IDH3B	protein_coding	2658393	2664219	-1	left (lower coordinate)	downstream	563198
+ENSG00000297027		lncRNA	3807322	3811832	-1	right (higher coordinate)	upstream	567742
+ENSG00000275491	LINC01730	lncRNA	3808293	3812434	1	right (higher coordinate)	upstream	568713
+ENSG00000101361	NOP56	protein_coding	2652460	2658396	1	left (lower coordinate)	downstream	569021
+ENSG00000226572	SNORD57	snoRNA	2656939	2657010	1	left (lower coordinate)	downstream	570407
+ENSG00000229686	SNORD56	snoRNA	2656624	2656694	1	left (lower coordinate)	downstream	570723
+ENSG00000212498	SNORD86	snoRNA	2656097	2656182	1	left (lower coordinate)	downstream	571235
+ENSG00000125843	AP5S1	protein_coding	3811257	3828909	1	right (higher coordinate)	upstream	571677
+ENSG00000271798	SNORA51	snoRNA	2655067	2655198	1	left (lower coordinate)	downstream	572219
+ENSG00000221116	SNORD110	snoRNA	2654212	2654286	1	left (lower coordinate)	downstream	573131
+ENSG00000284481	MIR1292	miRNA	2652777	2652842	1	left (lower coordinate)	downstream	574575
+ENSG00000294501		lncRNA	2626893	2652464	-1	left (lower coordinate)	downstream	574953
+ENSG00000149488	TMC2	protein_coding	2536573	2643580	1	left (lower coordinate)	downstream	583837
+ENSG00000088888	MAVS	protein_coding	3842694	3876123	1	right (higher coordinate)	upstream	603114
+ENSG00000229539	PANK2-AS1	lncRNA	3862613	3889202	-1	right (higher coordinate)	upstream	623033
+ENSG00000125779	PANK2	protein_coding	3888777	3929887	1	right (higher coordinate)	upstream	649197
+ENSG00000298229		lncRNA	2557272	2559199	-1	left (lower coordinate)	downstream	668218
+ENSG00000199024	MIR103A2	miRNA	3917494	3917571	1	right (higher coordinate)	upstream	677914
+ENSG00000283320	MIR103B2	miRNA	3917502	3917563	-1	right (higher coordinate)	upstream	677922
+ENSG00000275582		lncRNA	3921279	3923400	-1	right (higher coordinate)	upstream	681699
+ENSG00000101236	RNF24	protein_coding	3927309	4015598	-1	right (higher coordinate)	upstream	687729
+ENSG00000088876	ZNF343	protein_coding	2471467	2525028	-1	left (lower coordinate)	downstream	702389
+ENSG00000256566		protein_coding	2467212	2508907	-1	left (lower coordinate)	downstream	718510
+ENSG00000125835	SNRPB	protein_coding	2461634	2470884	-1	left (lower coordinate)	downstream	756533
+ENSG00000310768	SNORD119	snoRNA	2462952	2463047	-1	left (lower coordinate)	downstream	764370
+ENSG00000207305	Y_RNA	misc_RNA	2453010	2453117	-1	left (lower coordinate)	downstream	774300
+ENSG00000304393		lncRNA	4016686	4018373	-1	right (higher coordinate)	upstream	777106
+ENSG00000306206		lncRNA	4023670	4041744	-1	right (higher coordinate)	upstream	784090
+ENSG00000226608	FTLP3	processed_pseudogene	4023917	4024444	1	right (higher coordinate)	upstream	784337
+ENSG00000166948	TGM6	protein_coding	2380901	2432753	1	left (lower coordinate)	downstream	794664
+ENSG00000215063	RPL21P2	processed_pseudogene	4059633	4060113	-1	right (higher coordinate)	upstream	820053
+ENSG00000205300		lncRNA	4070004	4087001	-1	right (higher coordinate)	upstream	830424
+ENSG00000088826	SMOX	protein_coding	4120980	4187748	1	right (higher coordinate)	upstream	881400
+ENSG00000125780	TGM3	protein_coding	2295994	2341177	1	left (lower coordinate)	downstream	886240
+ENSG00000286022		protein_coding	2207328	2341059	1	left (lower coordinate)	downstream	886358
+ENSG00000289955		lncRNA	2330316	2331055	1	left (lower coordinate)	downstream	896362
+ENSG00000303036		lncRNA	2295770	2301424	-1	left (lower coordinate)	downstream	925993
+ENSG00000230176	LINC01433	lncRNA	4192932	4195953	1	right (higher coordinate)	upstream	953352
+ENSG00000171873	ADRA1D	protein_coding	4220283	4249305	-1	right (higher coordinate)	upstream	980703

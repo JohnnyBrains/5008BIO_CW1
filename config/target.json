@@ -1,0 +1,15 @@
+{
+  "gene_symbol": "SLC4A11",
+  "ensembl_gene_id": "ENSG00000088836",
+  "model_species": [
+    "mus_musculus",
+    "rattus_norvegicus",
+    "danio_rerio"
+  ],
+  "uniprot_accession": "Q8NBS3",
+  "amplicon_genomic": [
+    3233913,
+    3234215
+  ],
+  "gtex_gencode_id": "ENSG00000088836.12"
+}

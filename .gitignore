@@ -1,0 +1,14 @@
+# Python environments
+bioinfo_env/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Credentials and environment files
+.env
+.env.*
+
+# Temporary and backup files
+*.bak
+.DS_Store

@@ -1,0 +1,20 @@
+['median', 'tissueSiteDetailId', 'ontologyId', 'datasetId', 'gencodeId', 'geneSymbol', 'unit'] 54 tissues; units: <StringArray>
+['TPM']
+Length: 1, dtype: str
+             tissueSiteDetailId    median
+                        Thyroid 102.97000
+           Minor_Salivary_Gland  73.81430
+                 Kidney_Medulla  31.14760
+               Esophagus_Mucosa  20.67370
+     Skin_Sun_Exposed_Lower_leg  18.96170
+Skin_Not_Sun_Exposed_Suprapubic  15.20160
+                         Testis  12.82450
+                       Prostate   9.32993
+...
+     tissueSiteDetailId   median
+Heart_Atrial_Appendage 0.313294
+              Pancreas 0.288034
+         Artery_Tibial 0.287175
+           Whole_Blood 0.175620
+                 Liver 0.141708
+HPA top-level keys: ['Gene', 'Gene synonym', 'Ensembl', 'Gene description', 'Uniprot', 'Chromosome', 'Position', 'Protein class', 'Biological process', 'Molecular function', 'Disease involvement', 'Evidence', 'HPA evidence', 'UniProt evidence', 'NeXtProt evidence', 'RNA tissue specificity', 'RNA tissue distribution', 'RNA tissue specificity score', 'RNA tissue specific nTPM', 'RNA single cell type specificity', 'RNA single cell type distribution', 'RNA single cell type specificity score', 'RNA single cell type specific nCPM', 'RNA single cell type group specificity', 'RNA single cell type group distribution', 'RNA single cell type group specificity score', 'RNA single cell type group specific nCPM', 'RNA single nuclei brain specificity', 'RNA single nuclei brain distribution', 'RNA single nuclei brain specificity score', 'RNA single nuclei brain specific nCPM', 'RNA single nuclei brain neurons specificity', 'RNA single nuclei brain neurons distribution', 'RNA single nuclei brain neurons specificity score', 'RNA single nuclei brain neurons specific nCPM', 'RNA cancer specificity', 'RNA cancer distribution', 'RNA cancer specificity score', 'RNA cancer specific pTPM', 'RNA brain regional specificity', 'RNA brain regional distribution', 'RNA brain regional specificity score', 'RNA brain regional specific nTPM', 'RNA brain domain specificity', 'RNA brain domain distribution', 'RNA brain domain specificity score', 'RNA brain domain specific nTPM', 'RNA blood cell specificity', 'RNA blood cell distribution', 'RNA blood cell specificity score', 'RNA blood cell specific nTPM', 'RNA blood lineage specificity', 'RNA blood lineage distribution', 'RNA blood lineage specificity score', 'RNA blood lineage specific nTPM', 'RNA cell line specificity', 'RNA cell line distribution', 'RNA cell line specificity score', 'RNA cell line specific nTPM', 'RNA tissue cell type enrichment']

@@ -1,0 +1,4 @@
+species	gene_id	symbol	type	taxonomy_level	target_pct_id	query_pct_id	target_pct_pos	goc_score	wga_coverage	high_confidence	dn_ds
+rattus_norvegicus	ENSRNOG00000021234	Slc4a11	ortholog_one2one	Euarchontoglires	85.3828	84.1143	91.4153				
+mus_musculus	ENSMUSG00000074796	Slc4a11	ortholog_one2one	Euarchontoglires	85.2668	84.0	91.6473				
+danio_rerio	ENSDARG00000075532	slc4a11	ortholog_one2one	Euteleostomi	59.9291	57.9429	74.3499				

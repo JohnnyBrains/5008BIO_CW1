@@ -1,0 +1,5 @@
+module=5008BIO Human Genetic Diversity CW1
+deadline=2026-12-09 18:00 GMT
+organism=Homo sapiens
+assembly=GRCh38/hg38 (assumed;the brief does not specify)
+primer_source=5008BIO Aula page, week 3 allocation

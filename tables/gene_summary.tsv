@@ -1,0 +1,2 @@
+id	version	display_name	description	biotype	seq_region_name	start	end	strand	assembly_name	source	span_bp
+ENSG00000088836	16	SLC4A11	solute carrier family 4 member 11 [Source:HGNC Symbol;Acc:HGNC:16438]	protein_coding	20	3227417	3239580	-1	GRCh38	ensembl_havana	12164

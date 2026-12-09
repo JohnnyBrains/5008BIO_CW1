@@ -1,0 +1,44 @@
+ClinVar records matching (P/LP): 252 - retrieved IDs: 252
+variation_type
+Deletion                      57
+Duplication                   21
+Indel                          5
+Insertion                      3
+Microsatellite                12
+copy number gain              24
+copy number loss               3
+single nucleotide variant    127
+dtype: int64
+molecular_consequence
+frameshift variant; non-coding transcript variant                    63
+missense variant; non-coding transcript variant                      48
+                                                                     37
+nonsense; non-coding transcript variant                              34
+splice donor variant                                                 19
+splice acceptor variant                                              18
+intron variant                                                        7
+missense variant; non-coding transcript variant; intron variant       5
+frameshift variant; non-coding transcript variant; intron variant     4
+frameshift variant; intron variant                                    3
+inframe_deletion; non-coding transcript variant                       3
+splice donor variant; intron variant                                  3
+dtype: int64
+review_status
+                                                          5
+criteria provided, conflicting classifications           10
+criteria provided, multiple submitters, no conflicts     67
+criteria provided, single submitter                     150
+no assertion criteria provided                           20
+dtype: int64
+conditions
+not provided                                                                                                                                      89
+Corneal dystrophy-perceptive deafness syndrome                                                                                                    32
+See cases                                                                                                                                         19
+Corneal dystrophy-perceptive deafness syndrome; not provided                                                                                      14
+not provided; Corneal dystrophy-perceptive deafness syndrome                                                                                      14
+Corneal dystrophy-perceptive deafness syndrome; Corneal dystrophy, Fuchs endothelial, 4; Congenital hereditary endothelial dystrophy of cornea     9
+Congenital hereditary endothelial dystrophy of cornea                                                                                              7
+not specified                                                                                                                                      6
+                                                                                                                                                   5
+SLC4A11-related disorder                                                                                                                           4
+dtype: int64

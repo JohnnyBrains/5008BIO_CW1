@@ -1,0 +1,3 @@
+primer	sequence_5to3	length_nt	GC_percent	reverse_complement_5to3	last5_3prime	GC_in_last5	Tm_primer3_default_C
+forward	CAACTCACATGATGCAGAGCCAC	23	52.2	GTGGCTCTGCATCATGTGAGTTG	GCCAC	4	62.3
+reverse	TCCCTGGATAACGTGCTGC	19	57.9	GCAGCACGTTATCCAGGGA	GCTGC	4	59.8

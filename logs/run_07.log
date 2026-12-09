@@ -1,0 +1,23 @@
+ClinVar records matching (P/LP): 252 - retrieved IDs: 200
+variation_type
+Deletion                      53
+Duplication                   21
+Indel                          2
+Insertion                      2
+Microsatellite                10
+copy number gain               5
+copy number loss               1
+single nucleotide variant    106
+dtype: int64
+conditions
+not provided                                                                                                                                                    83
+Corneal dystrophy-perceptive deafness syndrome                                                                                                                  28
+Corneal dystrophy-perceptive deafness syndrome; not provided                                                                                                    12
+Corneal dystrophy-perceptive deafness syndrome; Corneal dystrophy, Fuchs endothelial, 4; Congenital hereditary endothelial dystrophy of cornea                   9
+not provided; Corneal dystrophy-perceptive deafness syndrome                                                                                                     9
+not specified                                                                                                                                                    6
+                                                                                                                                                                 5
+Congenital hereditary endothelial dystrophy of cornea                                                                                                            5
+SLC4A11-related disorder                                                                                                                                         4
+Corneal dystrophy-perceptive deafness syndrome; Congenital hereditary endothelial dystrophy of cornea; Corneal dystrophy, Fuchs endothelial, 4; not provided     4
+dtype: int64

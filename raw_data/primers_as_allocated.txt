@@ -1,0 +1,3 @@
+# label=sequence, 5'->3', exactly as allocated on Aula
+forward=CAACTCACATGATGCAGAGCCAC
+reverse=TCCCTGGATAACGTGCTGC

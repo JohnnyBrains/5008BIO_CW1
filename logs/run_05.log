@@ -1,0 +1,23 @@
+{'accession': 'Q8NBS3', 'entry_name': 'S4A11_HUMAN', 'entry_type': 'UniProtKB reviewed (Swiss-Prot)', 'protein_name': 'Solute carrier family 4 member 11', 'length_aa': 875, 'mass_Da': 98181, 'annotation_score': 5.0}
+FUNCTION: Multifunctional transporter with an impact in cell morphology and differentiation. In the presence of borate B(OH)4(-), acts as a voltage-dependent electrogenic Na(+)-coupled B(OH)4(-) cotransporter controlling boron homeostasis (PubMed:15525507). At early stages of stem cell differentiation, participates in synergy with ITGA5-ITGB1 and ITGAV-ITGB3 integrins and BMPR1A to promote cell adhesion and contractility that drives differentiation toward osteogenic commitment while inhibiting adipogenesis (By similarity). In the absence of B(OH)4(-), acts as a Na(+)-coupled OH(-) or H(+) permeable chan
+LOCATION: ['Cell membrane', 'Basolateral cell membrane']
+DISEASE: Corneal dystrophy and perceptive deafness CDPD {'database': 'MIM', 'id': '217400'}
+DISEASE: Corneal endothelial dystrophy CHED {'database': 'MIM', 'id': '217700'}
+DISEASE: Corneal dystrophy, Fuchs endothelial, 4 FECD4 {'database': 'MIM', 'id': '613268'}
+         type description  start  end
+Transmembrane     Helical    359  381
+Transmembrane     Helical    395  408
+Transmembrane     Helical    414  430
+Transmembrane     Helical    444  467
+Transmembrane     Helical    476  496
+Transmembrane     Helical    556  577
+Transmembrane     Helical    591  612
+Transmembrane     Helical    641  658
+Transmembrane     Helical    684  704
+Transmembrane     Helical    735  759
+Transmembrane     Helical    766  783
+Transmembrane     Helical    788  810
+Transmembrane     Helical    816  832
+Transmembrane     Helical    837  857
+{'RefSeq': ['NP_001167560.1', 'NP_001167561.1', 'NP_001387206.1', 'NP_001387207.1', 'NP_001387208.1'], 'PDB': ['7X1G', '7X1H', '7X1I', '7X1J'], 'AlphaFoldDB': ['Q8NBS3'], 'Ensembl': ['ENST00000380056.7', 'ENST00000380059.7', 'ENST00000642402.1'], 'MANE-Select': ['ENST00000642402.1'], 'InterPro': ['IPR011531', 'IPR003020', 'IPR016152'], 'Pfam': ['PF00955']}
+{'entryId': 'AF-Q8NBS3-F1', 'latestVersion': 6, 'globalMetricValue': 74.0, 'uniprotStart': 1, 'uniprotEnd': 875}
